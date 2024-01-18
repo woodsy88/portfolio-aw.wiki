@@ -1,0 +1,4 @@
+- not invited
+- invited
+- client assigned
+- payment received
